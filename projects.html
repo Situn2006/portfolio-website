@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Projects — Jordan Ellis, Frontend Developer</title>
+  <meta name="description" content="Case studies of accessible frontend projects by Jordan Ellis, including a real-time transit tracker, a budgeting app, and a design system audit.">
+  <meta name="author" content="Jordan Ellis">
+  <link rel="canonical" href="https://example.com/projects.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects — Jordan Ellis">
+  <meta property="og:description" content="Case studies of accessible frontend projects.">
+  <meta property="og:url" content="https://example.com/projects.html">
+
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrapper">
+      <a class="logo-mark" href="index.html">jordan<span class="dot">.</span>ellis</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero" aria-labelledby="projects-heading">
+      <div class="wrapper">
+        <span class="eyebrow">Selected work</span>
+        <h1 id="projects-heading">Projects</h1>
+        <p class="lede">Three projects, three different accessibility problems to solve.</p>
+      </div>
+    </section>
+
+    <!-- Each project is a self-contained, syndicatable piece of content,
+         which is exactly what <article> is for -->
+    <section aria-label="Project case studies">
+      <div class="wrapper">
+
+        <article id="transit-tracker" class="card" style="margin-bottom: 1.75rem;">
+          <div class="section-heading">
+            <span class="index">01</span>
+            <h2>Transit Tracker</h2>
+          </div>
+          <p>
+            A real-time bus arrival board for a metro transit authority. The original
+            version relied on color alone to indicate delays and updated silently,
+            invisible to screen-reader users. I rebuilt it with an ARIA live region
+            announcing changes, redundant text + icon status indicators, and full
+            keyboard support for filtering routes.
+          </p>
+          <ul class="tags" aria-label="Technologies used">
+            <li>React</li><li>ARIA Live Regions</li><li>WebSocket</li><li>WCAG 2.1 AA</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://example.com" target="_blank" rel="noopener noreferrer">Live site<span class="visually-hidden"> (opens in a new tab)</span></a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">Source<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+        </article>
+
+        <article id="ledger" class="card" style="margin-bottom: 1.75rem;">
+          <div class="section-heading">
+            <span class="index">02</span>
+            <h2>Ledger, a budgeting app</h2>
+          </div>
+          <p>
+            A personal finance dashboard. Charts were the hard problem: I paired every
+            visual chart with a keyboard-navigable data table and high-contrast color
+            pairs tested against common forms of color-vision deficiency.
+          </p>
+          <ul class="tags" aria-label="Technologies used">
+            <li>Vue</li><li>D3.js</li><li>Color contrast tooling</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://example.com" target="_blank" rel="noopener noreferrer">Live site<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+        </article>
+
+        <article id="audit" class="card">
+          <div class="section-heading">
+            <span class="index">03</span>
+            <h2>Component library audit</h2>
+          </div>
+          <p>
+            An accessibility audit of a 60-component design system ahead of a public
+            launch. Found and fixed 40+ issues, including missing form labels,
+            unreachable modal focus traps, and insufficient contrast in the button set.
+          </p>
+          <ul class="tags" aria-label="Technologies used">
+            <li>Storybook</li><li>Axe DevTools</li><li>Design Systems</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrapper">
+      <p>&copy; 2026 Jordan Ellis. Built with semantic HTML5.</p>
+      <nav aria-label="Social media">
+        <ul class="social-links">
+          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="mailto:hello@example.com">Email</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

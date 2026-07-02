@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact — Jordan Ellis, Frontend Developer</title>
+  <meta name="description" content="Get in touch with Jordan Ellis for frontend development and accessibility consulting work.">
+  <meta name="author" content="Jordan Ellis">
+  <link rel="canonical" href="https://example.com/contact.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact — Jordan Ellis">
+  <meta property="og:description" content="Get in touch for frontend development and accessibility consulting.">
+  <meta property="og:url" content="https://example.com/contact.html">
+
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrapper">
+      <a class="logo-mark" href="index.html">jordan<span class="dot">.</span>ellis</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero" aria-labelledby="contact-heading">
+      <div class="wrapper">
+        <span class="eyebrow">Get in touch</span>
+        <h1 id="contact-heading">Let's talk about your project.</h1>
+        <p class="lede">Fill out the form below, or reach me directly through any of the channels underneath it.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="form-heading">
+      <div class="wrapper">
+        <div class="section-heading">
+          <span class="index">01</span>
+          <h2 id="form-heading">Send a message</h2>
+        </div>
+
+        <!-- novalidate: we run our own JS validation so we can control
+             error messaging and focus management for screen readers -->
+        <form class="contact-form" id="contact-form" novalidate>
+
+          <div class="form-field">
+            <label for="name">Name <span class="required-flag" aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              autocomplete="name"
+              required
+              aria-required="true"
+              aria-describedby="name-error"
+            >
+            <!-- role="alert" makes the browser announce new error text
+                 immediately; empty by default so nothing is read on load -->
+            <p class="error-message" id="name-error" role="alert"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email <span class="required-flag" aria-hidden="true">*</span></label>
+            <span class="hint" id="email-hint">We'll only use this to reply to you.</span>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              required
+              aria-required="true"
+              aria-describedby="email-hint email-error"
+            >
+            <p class="error-message" id="email-error" role="alert"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="subject">Subject</label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              autocomplete="off"
+            >
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message <span class="required-flag" aria-hidden="true">*</span></label>
+            <span class="hint" id="message-hint">Minimum 10 characters.</span>
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              required
+              aria-required="true"
+              aria-describedby="message-hint message-error"
+            ></textarea>
+            <p class="error-message" id="message-error" role="alert"></p>
+          </div>
+
+          <div>
+            <button type="submit" class="btn btn-primary">Send message</button>
+          </div>
+
+          <!-- aria-live="polite" + role="status": announces the overall
+               submit result without interrupting the user mid-task -->
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section aria-labelledby="other-ways-heading">
+      <div class="wrapper">
+        <div class="section-heading">
+          <span class="index">02</span>
+          <h2 id="other-ways-heading">Other ways to reach me</h2>
+        </div>
+
+        <ul class="contact-methods">
+          <li>
+            <span class="visually-hidden">Email: </span>
+            <a href="mailto:hello@example.com">hello@example.com</a>
+          </li>
+          <li>
+            <span class="visually-hidden">LinkedIn: </span>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">linkedin.com/in/jordanellis<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </li>
+          <li>
+            <span class="visually-hidden">GitHub: </span>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com/jordanellis<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrapper">
+      <p>&copy; 2026 Jordan Ellis. Built with semantic HTML5.</p>
+      <nav aria-label="Social media">
+        <ul class="social-links">
+          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="mailto:hello@example.com">Email</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

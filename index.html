@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ========== SEO META TAGS ========== -->
+  <title>Jordan Ellis — Frontend Developer Portfolio</title>
+  <meta name="description" content="Jordan Ellis is a frontend developer specializing in accessible, performant web interfaces. Explore projects, skills, and get in touch.">
+  <meta name="keywords" content="frontend developer, web accessibility, portfolio, HTML5, CSS, JavaScript">
+  <meta name="author" content="Jordan Ellis">
+  <link rel="canonical" href="https://example.com/index.html">
+
+  <!-- Open Graph / social preview tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jordan Ellis — Frontend Developer Portfolio">
+  <meta property="og:description" content="Accessible, performant web interfaces. Explore projects, skills, and get in touch.">
+  <meta property="og:url" content="https://example.com/index.html">
+  <meta property="og:image" content="https://example.com/assets/og-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Skip link: first focusable element, lets keyboard/screen-reader
+       users bypass repeated nav and jump to main content -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ========== HEADER / SITE NAV ========== -->
+  <header class="site-header">
+    <div class="wrapper">
+      <a class="logo-mark" href="index.html">jordan<span class="dot">.</span>ellis</a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+
+      <!-- <nav> is a landmark; aria-label distinguishes it from other
+           navs (e.g. footer nav) for screen reader users -->
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main id="main-content">
+
+    <!-- Hero uses <section> with an accessible name via aria-labelledby,
+         not a bare <div>, since it's a distinct thematic block -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="wrapper">
+        <span class="eyebrow">Frontend Developer</span>
+        <h1 id="hero-heading">I build interfaces that work for everyone, on every device.</h1>
+        <p class="lede">
+          I'm Jordan Ellis, a frontend developer focused on semantic HTML, accessible
+          interaction design, and interfaces fast enough to feel invisible.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="projects.html">View my work</a>
+          <a class="btn btn-secondary" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured projects preview -->
+    <section aria-labelledby="featured-heading">
+      <div class="wrapper">
+        <div class="section-heading">
+          <span class="index">01</span>
+          <h2 id="featured-heading">Featured work</h2>
+        </div>
+
+        <ul class="card-grid">
+          <li class="card">
+            <h3>Transit Tracker</h3>
+            <p>A real-time bus arrival board built for a city transit authority, rebuilt from the ground up for keyboard and screen-reader access.</p>
+            <ul class="tags" aria-label="Technologies used">
+              <li>React</li><li>ARIA Live Regions</li><li>WebSocket</li>
+            </ul>
+            <div class="card-links">
+              <a href="projects.html#transit-tracker">Case study</a>
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer">Live site<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </div>
+          </li>
+
+          <li class="card">
+            <h3>Ledger, a budgeting app</h3>
+            <p>A personal finance dashboard with high-contrast data visualizations and full keyboard chart navigation.</p>
+            <ul class="tags" aria-label="Technologies used">
+              <li>Vue</li><li>D3.js</li><li>WCAG AA</li>
+            </ul>
+            <div class="card-links">
+              <a href="projects.html#ledger">Case study</a>
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer">Live site<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </div>
+          </li>
+
+          <li class="card">
+            <h3>Component library audit</h3>
+            <p>Led an accessibility audit of a 60-component design system, closing 40+ WCAG issues before a public release.</p>
+            <ul class="tags" aria-label="Technologies used">
+              <li>Storybook</li><li>Axe DevTools</li><li>Design Systems</li>
+            </ul>
+            <div class="card-links">
+              <a href="projects.html#audit">Case study</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Quick skills snapshot -->
+    <section aria-labelledby="skills-heading">
+      <div class="wrapper">
+        <div class="section-heading">
+          <span class="index">02</span>
+          <h2 id="skills-heading">What I work with</h2>
+        </div>
+
+        <!-- <dl> is the correct semantic element for term/description pairs -->
+        <dl class="skills-list">
+          <div>
+            <dt>Markup</dt>
+            <dd>Semantic HTML5, WAI-ARIA, microdata</dd>
+          </div>
+          <div>
+            <dt>Styling</dt>
+            <dd>CSS Grid &amp; Flexbox, design tokens, responsive layout</dd>
+          </div>
+          <div>
+            <dt>Scripting</dt>
+            <dd>JavaScript (ES2023), React, Vue</dd>
+          </div>
+          <div>
+            <dt>Quality</dt>
+            <dd>Lighthouse, Axe, screen-reader testing (NVDA, VoiceOver)</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="wrapper">
+      <p>&copy; <span id="year">2026</span> Jordan Ellis. Built with semantic HTML5.</p>
+      <nav aria-label="Social media">
+        <ul class="social-links">
+          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="mailto:hello@example.com">Email</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

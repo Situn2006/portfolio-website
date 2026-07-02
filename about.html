@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About — Jordan Ellis, Frontend Developer</title>
+  <meta name="description" content="Learn about Jordan Ellis's background, experience, and approach to building accessible frontend interfaces.">
+  <meta name="author" content="Jordan Ellis">
+  <link rel="canonical" href="https://example.com/about.html">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="About — Jordan Ellis">
+  <meta property="og:description" content="Background, experience, and approach to accessible frontend development.">
+  <meta property="og:url" content="https://example.com/about.html">
+
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrapper">
+      <a class="logo-mark" href="index.html">jordan<span class="dot">.</span>ellis</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero" aria-labelledby="about-heading">
+      <div class="wrapper">
+        <span class="eyebrow">About</span>
+        <h1 id="about-heading">Building for the person you can't see.</h1>
+        <p class="lede">
+          I got into accessibility work after watching a screen-reader user try to buy
+          groceries on a site I'd shipped &mdash; and fail, silently, at checkout. I've built
+          for every user in the room ever since.
+        </p>
+      </div>
+    </section>
+
+    <!-- A self-contained piece of content (a personal statement) is a
+         reasonable fit for <article>, since it could stand on its own -->
+    <section aria-labelledby="bio-heading">
+      <div class="wrapper">
+        <div class="section-heading">
+          <span class="index">01</span>
+          <h2 id="bio-heading">Bio</h2>
+        </div>
+        <article>
+          <p>
+            I'm a frontend developer with six years of experience building
+            production interfaces for transit, fintech, and civic-tech products.
+            My work sits at the intersection of clean code and real usability:
+            semantic markup, ARIA where it earns its place, and interfaces that
+            hold up under keyboard-only and screen-reader navigation, not just
+            a mouse.
+          </p>
+          <p>
+            Outside of client work, I mentor junior developers on accessibility
+            fundamentals and contribute fixes to a handful of open-source
+            component libraries.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience timeline -->
+    <section aria-labelledby="experience-heading">
+      <div class="wrapper">
+        <div class="section-heading">
+          <span class="index">02</span>
+          <h2 id="experience-heading">Experience</h2>
+        </div>
+
+        <ol class="timeline">
+          <li>
+            <time datetime="2023">2023 &ndash; Present</time>
+            <h3>Senior Frontend Developer, Transit Authority Digital Team</h3>
+            <p>Rebuilt the public arrivals board as an accessible, real-time interface used by ~200,000 riders monthly.</p>
+          </li>
+          <li>
+            <time datetime="2021">2021 &ndash; 2023</time>
+            <h3>Frontend Developer, Ledger Financial</h3>
+            <p>Owned the component library and led a WCAG 2.1 AA compliance audit ahead of a public launch.</p>
+          </li>
+          <li>
+            <time datetime="2019">2019 &ndash; 2021</time>
+            <h3>Junior Developer, Civic Interfaces Co-op</h3>
+            <p>Built form-heavy government service pages, learning accessibility fundamentals from day one.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Detailed skills -->
+    <section aria-labelledby="skills-detail-heading">
+      <div class="wrapper">
+        <div class="section-heading">
+          <span class="index">03</span>
+          <h2 id="skills-detail-heading">Tools &amp; practices</h2>
+        </div>
+
+        <dl class="skills-list">
+          <div>
+            <dt>Languages</dt>
+            <dd>HTML5, CSS3, JavaScript (ES2023), TypeScript</dd>
+          </div>
+          <div>
+            <dt>Frameworks</dt>
+            <dd>React, Vue, Astro</dd>
+          </div>
+          <div>
+            <dt>Accessibility</dt>
+            <dd>WAI-ARIA 1.2, WCAG 2.1 AA, screen-reader QA</dd>
+          </div>
+          <div>
+            <dt>Testing</dt>
+            <dd>Axe, Lighthouse CI, Playwright</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrapper">
+      <p>&copy; 2026 Jordan Ellis. Built with semantic HTML5.</p>
+      <nav aria-label="Social media">
+        <ul class="social-links">
+          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="mailto:hello@example.com">Email</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
